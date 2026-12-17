@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tagrawal029/us-business-days",
   "title": "US Business Days & Holidays",
-  "description": "US business-day and NYSE market math for agents: add/count business days, federal + 10 state holidays, bank calendar, trading days, market hours, T+1 settlement. Needs a RapidAPI key (free plan).",
+  "description": "US business days, federal + 10 state holidays, NYSE trading days and T+1 settlement.",
   "version": "1.0.0",
   "websiteUrl": "https://rapidapi.com/tagrawal029/api/us-business-days-and-holidays",
   "remotes": [
