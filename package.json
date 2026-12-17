@@ -1,0 +1,13 @@
+{
+  "name": "us-business-days-worker",
+  "version": "1.0.0",
+  "description": "US Business Day & Deadline Calculator: Cloudflare Worker with REST, MCP and optional x402 payments",
+  "type": "module",
+  "main": "src/index.js",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "esbuild src/index.js --bundle --minify --format=esm --target=es2022 --outfile=dist/worker.min.js"
+  }
+}

@@ -1,0 +1,12 @@
+# Optional: only needed if you deploy with the wrangler CLI instead of pasting
+# dist/worker.min.js into the Cloudflare dashboard.
+name = "us-business-days"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+PAYMENT_MODE = "off"
+# PAY_TO = ""            # your own USDC receiving address on Base (set only when enabling x402)
+# PRICE_ATOMIC = "2000"  # $0.002 in USDC atomic units (6 decimals)
+# FACILITATOR_URL = ""   # x402 facilitator base URL (must expose /verify and /settle)
+# X402_NETWORK = "base"  # or "base-sepolia" for testing
