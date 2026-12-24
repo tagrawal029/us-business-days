@@ -78,7 +78,7 @@ The USDC contract addresses in `src/payment.js` are Circle's published ones: Bas
 ## Develop and test
 
 ```bash
-node --test test/*.test.js        # 34 tests, Node 18+ (uses global Request/Response)
+node --test test/*.test.js        # 60 tests, Node 18+ (uses global Request/Response)
 npx esbuild src/index.js --bundle --minify --format=esm --target=es2022 --outfile=dist/worker.min.js
 ```
 
